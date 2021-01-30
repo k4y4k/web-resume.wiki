@@ -10,8 +10,8 @@ It's 100% functional, just not included by default. I need it for my own purpose
 
 # Address
 
-By default, Address only queries for `city` and `region` fields, and so only renders an excerpt like this:
+By default, Address only queries for `city`, `region`, and `countryCode` fields, and so only renders an excerpt like this:
 
-> San Francisco, California
+> San Francisco, California, US
 
 The rest of the spec is properly handled, but you'll need to add queries for the remaining fields, and override `<Address />`'s `restrictDisplay` prop.
